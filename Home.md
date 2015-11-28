@@ -7,5 +7,6 @@ For Compiling in Windows
 3. Typing command make to compile all the files
 4. Then you will get three executable files. They can be run within Cygwin terminal.
 5. The three exe files can also be run in Windows, but cygwin1.dll is required. cygwin1.dll can be found at %YOUR-CYGWIN-PATH%/bin.
+
 ## 2. Installing
 ## 3. Using
